@@ -22,6 +22,7 @@
   },
   "exclude": [
     "build",
+    "scripts",
     "test"
   ]
 }
